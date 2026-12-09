@@ -1,4 +1,4 @@
-window.SNAPSHOT = '8. Dezember 2026';
+window.SNAPSHOT = '9. Dezember 2026';
 window.OBJECTIVES = [
  {
   "id": "267",
@@ -95,38 +95,6 @@ window.OBJECTIVES = [
      {
       "kind": "item",
       "text": "20 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "273",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Play 3",
-  "desc": "Complete these objectives to earn rewards. All rewards are untradeable.",
-  "ends": "2027-01-14T08:59:00Z",
-  "starts": "2026-12-04T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "4× Gold-Spielerpack 85+"
-   },
-   {
-    "kind": "item",
-    "text": "250 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Play 3",
-    "desc": "Play 3 matches in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "coins",
-      "text": "100 Münzen"
      }
     ]
    }
@@ -264,6 +232,38 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "273",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Play 3",
+  "desc": "Complete these objectives to earn rewards.  All rewards are untradeable.",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-04T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "4× Gold-Spielerpack 85+"
+   },
+   {
+    "kind": "item",
+    "text": "250 PL Barclaysmen Tokens"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Play 3",
+    "desc": "Play 3 matches in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "coins",
+      "text": "100 Münzen"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "203",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
@@ -296,7 +296,7 @@ window.OBJECTIVES = [
   "cat": "Kampagnen",
   "catKey": "Campaigns",
   "title": "Daily Fixings",
-  "desc": "Complete these objectives to earn rewards. All rewards are untradeable.",
+  "desc": "Complete these objectives to earn rewards.  All rewards are untradeable.",
   "ends": "2026-12-10T18:59:00Z",
   "starts": "2026-12-03T19:00:00Z",
   "rewards": [
@@ -793,67 +793,6 @@ window.OBJECTIVES = [
      {
       "kind": "pack",
       "text": "Gold Pack"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "206",
-  "cat": "FC Pro",
-  "catKey": "FC Pro",
-  "title": "FC Pro Open Matchday 1&2",
-  "desc": "Join in on the action of the FC Pro Open Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable.",
-  "ends": "2026-12-08T18:59:00Z",
-  "starts": "2026-11-28T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "3× Gold-Spielerpack 84+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Matchday 2",
-    "desc": "Watch the FC Pro Open Matchday 2 broadcast for at least 60 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "FC Pro Live Team 2 Guarantee Pack"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Matchday 2",
-    "desc": "Watch the FC Pro Open Matchday 2 broadcast for at least 15 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Matchday 1",
-    "desc": "Watch the FC Pro Open Matchday 1 broadcast for at least 60 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "FC Pro Live Team 1 Guarantee Pack"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Matchday 1",
-    "desc": "Watch the FC Pro Open Matchday 1 broadcast for at least 15 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
      }
     ]
    }
