@@ -1,100 +1,35 @@
-window.SNAPSHOT = '11. Dezember 2026';
+window.SNAPSHOT = '12. Dezember 2026';
 window.OBJECTIVES = [
  {
-  "id": "283",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Rivals Across Europe Objective",
-  "desc": "Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable.",
-  "ends": "2026-12-18T18:59:00Z",
-  "starts": "2026-12-11T19:00:00Z",
+  "id": "293",
+  "cat": "FC Pro",
+  "catKey": "FC Pro",
+  "title": "FC Pro Open: Matchday 5 & 6",
+  "desc": "Join in on the action of the FC Pro Open Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable.",
+  "ends": "2026-12-28T18:59:00Z",
+  "starts": "2026-12-12T19:00:00Z",
   "rewards": [
    {
-    "kind": "player",
-    "rating": "86",
-    "pos": [
-     "RW",
-     "RM",
-     "CAM"
-    ],
-    "name": "Harry Wilson",
-    "stats": [
-     [
-      "PAC",
-      "84"
-     ],
-     [
-      "SHO",
-      "88"
-     ],
-     [
-      "PAS",
-      "87"
-     ],
-     [
-      "DRI",
-      "87"
-     ],
-     [
-      "DEF",
-      "50"
-     ],
-     [
-      "PHY",
-      "64"
-     ]
-    ],
-    "label": "86 Harry Wilson",
-    "col": {
-     "header": "#fcfcf7",
-     "name": "#fcfcf7",
-     "attribute-values": "#fcfcf7",
-     "chip-bg": "#303636"
-    }
-   },
-   {
-    "kind": "item",
-    "text": "100 PL Barclaysmen Tokens"
+    "kind": "pack",
+    "text": "3× Gold-Spielerpack 84+"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Le Classique",
-    "desc": "Score 2 free kick goals while having min 1 player from both Ligue 1 PSG and OM in your starting 11 in any FUT game mode.",
+    "title": "Matchday 6",
+    "desc": "Watch the FC Pro Open Matchday 6 broadcast for at least 60 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "300 PL Barclaysmen Tokens"
+      "kind": "pack",
+      "text": "FC Pro Live Team 3 Guarantee Pack"
      }
     ]
    },
    {
     "n": 2,
-    "title": "El Clásico",
-    "desc": "Score a finesse goal in 5 separate matches while having min 1 player from both LALIGA Real Madrid and FC Barcelona in your starting 11 in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "250 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "El Gran Derbi",
-    "desc": "Score 3 chip shot goals while having min 1 player from both LALIGA Sevilla FC and Real Betis in your starting 11 in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "120 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Der Klassiker",
-    "desc": "Score 3 goals from outside the box while having min 1 player from both Bundesliga FC Bayern München and Borussia Dortmund in your starting 11 in any FUT game mode.",
+    "title": "Matchday 6",
+    "desc": "Watch the FC Pro Open Matchday 6 broadcast for at least 15 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC.",
     "rewards": [
      {
       "kind": "pack",
@@ -103,133 +38,63 @@ window.OBJECTIVES = [
     ]
    },
    {
-    "n": 5,
-    "title": "North London Derby",
-    "desc": "Assist with a cross in 4 separate matches while having min 1 player from both Premier League Arsenal and Spurs in your starting 11 in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "Derby d'Italia",
-    "desc": "Assist with a through ball in 3 separate matches while having min 1 player from both Serie A Juventus and Lombardia FC in your starting 11 in any FUT game mode.",
+    "n": 3,
+    "title": "Matchday 5",
+    "desc": "Watch the FC Pro Open Matchday 5 broadcast for at least 60 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "3× Gold-Spielerpack 82+"
+      "text": "FC Pro Live Team 2 Guarantee Pack"
      }
     ]
    },
    {
-    "n": 7,
-    "title": "Derby della Capitale",
-    "desc": "Concede less than 2 goals in 3 separate matches while having min 1 player from both Serie A AS Roma and SS Lazio in your starting 11 in any FUT game mode.",
+    "n": 4,
+    "title": "Matchday 5",
+    "desc": "Watch the FC Pro Open Matchday 5 broadcast for at least 15 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "5× Gold-Spielerpack 81+"
-     }
-    ]
-   },
-   {
-    "n": 8,
-    "title": "North West Derby",
-    "desc": "Score at least 1 low driven goal in 5 separate matches while having min 1 player from both Premier League Liverpool and Manchester United in your starting 11 in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
+      "text": "5× Gold-Spielerpack 82+"
      }
     ]
    }
   ]
  },
  {
-  "id": "297",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Liga BBVA MX - Global Stage",
-  "desc": "Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable.",
-  "ends": "2026-12-18T18:59:00Z",
+  "id": "288",
+  "cat": "FC Pro",
+  "catKey": "FC Pro",
+  "title": "UEFA eEuros",
+  "desc": "Join in on the action of the eEuros Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable.",
+  "ends": "2026-12-19T18:59:00Z",
   "starts": "2026-12-11T19:00:00Z",
   "rewards": [
    {
-    "kind": "item",
-    "text": "Pentapichichi"
-   },
-   {
-    "kind": "coins",
-    "text": "15.000 Münzen"
+    "kind": "pack",
+    "text": "5× Gold-Spielerpack 83+"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Full Shift",
-    "desc": "Play 7 matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "title": "Watch for 60",
+    "desc": "Watch the UEFA eEuros Broadcast for at least 60 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+      "text": "5× Gold-Spielerpack 82+"
      }
     ]
    },
    {
     "n": 2,
-    "title": "Victory Lap",
-    "desc": "Win 3 matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "title": "Watch for 15",
+    "desc": "Watch the UEFA eEuros Broadcast for at least 15 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Squeaky Clean",
-    "desc": "Keep a clean sheet with min. 3 Liga BBVA MX players in your starting 11.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Perfect Timing",
-    "desc": "Score a volley in any FUT game mode with a player from Mexico in your starting 11.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Thread the Needle",
-    "desc": "Assist 1 goal with a through ball in 3 separate matches with min. 3 Liga BBVA MX players in your starting 11.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "Top Scorer",
-    "desc": "Score 15 goals in any FUT game mode with min. 3 Liga BBVA MX players in your starting 11.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+      "text": "5× Gold-Spielerpack 81+"
      }
     ]
    }
@@ -418,84 +283,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "251",
-  "cat": "FC Pro",
-  "catKey": "FC Pro",
-  "title": "FC Pro Open Cup 2",
-  "desc": "Show your skills in the FC Pro Open Cup 2 to complete the group and earn rewards. All rewards are untradeable.",
-  "ends": "2026-12-23T18:59:00Z",
-  "starts": "2026-12-11T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "FC Pro Competitor Badge"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Compete",
-    "desc": "Play 5 matches in the FC Pro Open Cup 2.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "Abzeichen"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Reach Division 5 Rivals",
-    "desc": "Reach Division 5 in Rivals to qualify for the FC Pro Open Cup 2.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "Abzeichen"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "288",
-  "cat": "FC Pro",
-  "catKey": "FC Pro",
-  "title": "UEFA eEuros",
-  "desc": "Join in on the action of the eEuros Broadcast at Twitch/EASPORTSFC or YouTube/EASPORTSFCPRO to earn your viewership rewards! All rewards are untradeable.",
-  "ends": "2026-12-19T18:59:00Z",
-  "starts": "2026-12-11T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "5× Gold-Spielerpack 83+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Watch for 60",
-    "desc": "Watch the UEFA eEuros Broadcast for at least 60 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Watch for 15",
-    "desc": "Watch the UEFA eEuros Broadcast for at least 15 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 81+"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "279",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
@@ -592,6 +379,476 @@ window.OBJECTIVES = [
        "attribute-values": "#fcfcf7",
        "chip-bg": "#303636"
       }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "283",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Rivals Across Europe Objective",
+  "desc": "Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable.",
+  "ends": "2026-12-18T18:59:00Z",
+  "starts": "2026-12-11T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "86",
+    "pos": [
+     "RW",
+     "RM",
+     "CAM"
+    ],
+    "name": "Harry Wilson",
+    "stats": [
+     [
+      "PAC",
+      "84"
+     ],
+     [
+      "SHO",
+      "88"
+     ],
+     [
+      "PAS",
+      "87"
+     ],
+     [
+      "DRI",
+      "87"
+     ],
+     [
+      "DEF",
+      "50"
+     ],
+     [
+      "PHY",
+      "64"
+     ]
+    ],
+    "label": "86 Harry Wilson",
+    "col": {
+     "header": "#fcfcf7",
+     "name": "#fcfcf7",
+     "attribute-values": "#fcfcf7",
+     "chip-bg": "#303636"
+    }
+   },
+   {
+    "kind": "item",
+    "text": "100 PL Barclaysmen Tokens"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Le Classique",
+    "desc": "Score 2 free kick goals while having min 1 player from both Ligue 1 PSG and OM in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "300 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "El Clásico",
+    "desc": "Score a finesse goal in 5 separate matches while having min 1 player from both LALIGA Real Madrid and FC Barcelona in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "250 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "El Gran Derbi",
+    "desc": "Score 3 chip shot goals while having min 1 player from both LALIGA Sevilla FC and Real Betis in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "120 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Der Klassiker",
+    "desc": "Score 3 goals from outside the box while having min 1 player from both Bundesliga FC Bayern München and Borussia Dortmund in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "North London Derby",
+    "desc": "Assist with a cross in 4 separate matches while having min 1 player from both Premier League Arsenal and Spurs in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Derby d'Italia",
+    "desc": "Assist with a through ball in 3 separate matches while having min 1 player from both Serie A Juventus and Lombardia FC in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "3× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Derby della Capitale",
+    "desc": "Concede less than 2 goals in 3 separate matches while having min 1 player from both Serie A AS Roma and SS Lazio in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 81+"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "North West Derby",
+    "desc": "Score at least 1 low driven goal in 5 separate matches while having min 1 player from both Premier League Liverpool and Manchester United in your starting 11 in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "251",
+  "cat": "FC Pro",
+  "catKey": "FC Pro",
+  "title": "FC Pro Open Cup 2",
+  "desc": "Show your skills in the FC Pro Open Cup 2 to complete the group and earn rewards. All rewards are untradeable.",
+  "ends": "2026-12-23T18:59:00Z",
+  "starts": "2026-12-11T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "FC Pro Competitor Badge"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Compete",
+    "desc": "Play 5 matches in the FC Pro Open Cup 2.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "Abzeichen"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Reach Division 5 Rivals",
+    "desc": "Reach Division 5 in Rivals to qualify for the FC Pro Open Cup 2.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "Abzeichen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "295",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Liga BBVA MX - Homegrown",
+  "desc": "Bring the energy of the stadium to the pitch with Liga BBVA MX's finest. Complete all challenges to earn rewards. All rewards are untradeable.",
+  "ends": "2026-12-18T18:59:00Z",
+  "starts": "2026-12-11T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pick",
+    "text": "1 of 3 Liga BBVA MX Player Pick"
+   },
+   {
+    "kind": "item",
+    "text": "Auszeichnung"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Unstoppable",
+    "desc": "Win 5 matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Perfection",
+    "desc": "Keep a clean sheet for 2 matches with a player from Mexico in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     },
+     {
+      "kind": "item",
+      "text": "Stadion-Thema"
+     },
+     {
+      "kind": "item",
+      "text": "Stadium"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Playmaker",
+    "desc": "Assist 10 goals with min. 5 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     },
+     {
+      "kind": "item",
+      "text": "Stadion-Hintergrund-Tifo"
+     },
+     {
+      "kind": "item",
+      "text": "Stadion-Tifo"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Goal Machine",
+    "desc": "Score 15 goals in any FUT game mode with min. 5 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     },
+     {
+      "kind": "item",
+      "text": "Hugo Sánchez 2 Tifo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "297",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Liga BBVA MX - Global Stage",
+  "desc": "Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable.",
+  "ends": "2026-12-18T18:59:00Z",
+  "starts": "2026-12-11T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "Pentapichichi"
+   },
+   {
+    "kind": "coins",
+    "text": "15.000 Münzen"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Full Shift",
+    "desc": "Play 7 matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Victory Lap",
+    "desc": "Win 3 matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Squeaky Clean",
+    "desc": "Keep a clean sheet with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Perfect Timing",
+    "desc": "Score a volley in any FUT game mode with a player from Mexico in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Thread the Needle",
+    "desc": "Assist 1 goal with a through ball in 3 separate matches with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Top Scorer",
+    "desc": "Score 15 goals in any FUT game mode with min. 3 Liga BBVA MX players in your starting 11.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Liga BBVA MX Bronze & Silver Mixed Players Pack"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "213",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Wöchentliche Rush-Punkte",
+  "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
+  "ends": "2026-12-17T18:59:00Z",
+  "starts": "2026-12-10T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "100 PL Barclaysmen Tokens"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "35.000 Rush-Punkte",
+    "desc": "Erreiche 35.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "60 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "25.000 Rush-Punkte",
+    "desc": "Erreiche 25.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "20.000 Rush-Punkte",
+    "desc": "Erreiche 20.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "40 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "10.000 Rush-Punkte",
+    "desc": "Erreiche 10.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "30 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "2.500 Rush-Punkte",
+    "desc": "Erreiche 2.500 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "20 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "221",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Tagesaufgaben",
+  "desc": "Play, complete and earn  from daily objective every 24 hours!",
+  "ends": "2026-12-17T18:59:00Z",
+  "starts": "2026-12-10T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "season",
+    "text": "10 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 1",
+    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "10 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Torerfolg",
+    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "10 Saisonpunkte"
      }
     ]
    }
@@ -761,217 +1018,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "213",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "Wöchentliche Rush-Punkte",
-  "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
-  "ends": "2026-12-17T18:59:00Z",
-  "starts": "2026-12-10T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "100 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "35.000 Rush-Punkte",
-    "desc": "Erreiche 35.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "60 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "25.000 Rush-Punkte",
-    "desc": "Erreiche 25.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "20.000 Rush-Punkte",
-    "desc": "Erreiche 20.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "40 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "10.000 Rush-Punkte",
-    "desc": "Erreiche 10.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "30 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "2.500 Rush-Punkte",
-    "desc": "Erreiche 2.500 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "20 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "221",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "Tagesaufgaben",
-  "desc": "Play, complete and earn  from daily objective every 24 hours!",
-  "ends": "2026-12-17T18:59:00Z",
-  "starts": "2026-12-10T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "season",
-    "text": "10 Saisonpunkte"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 1",
-    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "10 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Torerfolg",
-    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "10 Saisonpunkte"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "267",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Premier League Showcase",
-  "desc": "Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable.",
-  "ends": "2026-12-12T18:59:00Z",
-  "starts": "2026-12-05T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "PL Barclaysmen Premium Badge"
-   },
-   {
-    "kind": "item",
-    "text": "150 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Win 8",
-    "desc": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "50 Saisonpunkte"
-     },
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     },
-     {
-      "kind": "item",
-      "text": "Positional Excellence"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 15",
-    "desc": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "50 Saisonpunkte"
-     },
-     {
-      "kind": "item",
-      "text": "80 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Premier 10",
-    "desc": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "50 Saisonpunkte"
-     },
-     {
-      "kind": "item",
-      "text": "60 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "25 Tore",
-    "desc": "Score 25 goals using PL players in any Football Ultimate Team game mode.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "50 Saisonpunkte"
-     },
-     {
-      "kind": "item",
-      "text": "40 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "5 Tore",
-    "desc": "Score 5 goals using PL players in any Football Ultimate Team game mode.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "50 Saisonpunkte"
-     },
-     {
-      "kind": "item",
-      "text": "20 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "273",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
@@ -1059,6 +1105,103 @@ window.OBJECTIVES = [
      {
       "kind": "pack",
       "text": "5× Gold-Spielerpack 75–82"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "264",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "London Blues",
+  "desc": "Celebrate Chelsea's dominance at the start of the era and earn exclusive rewards! All rewards are untradable.",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-03T09:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "88",
+    "pos": [
+     "CM",
+     "CDM",
+     "CAM"
+    ],
+    "name": "Frank Lampard",
+    "stats": [
+     [
+      "PAC",
+      "81"
+     ],
+     [
+      "SHO",
+      "90"
+     ],
+     [
+      "PAS",
+      "87"
+     ],
+     [
+      "DRI",
+      "85"
+     ],
+     [
+      "DEF",
+      "78"
+     ],
+     [
+      "PHY",
+      "80"
+     ]
+    ],
+    "label": "88 Frank Lampard (loan)",
+    "col": {
+     "header": "#54462b",
+     "name": "#54462b",
+     "attribute-values": "#54462b",
+     "chip-bg": "#dbdbdb"
+    }
+   },
+   {
+    "kind": "item",
+    "text": "300 PL Barclaysmen Tokens"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "POTY",
+    "desc": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Champions",
+    "desc": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     },
+     {
+      "kind": "item",
+      "text": "Abzeichen"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Golden Boot",
+    "desc": "Score 5 goals in the PL Barclaysmen Live Event with a player from France.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
      }
     ]
    }
@@ -1197,103 +1340,6 @@ window.OBJECTIVES = [
      {
       "kind": "pack",
       "text": "Max. 89 PL Barclaysmen Guarantee Pack"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "264",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "London Blues",
-  "desc": "Celebrate Chelsea's dominance at the start of the era and earn exclusive rewards! All rewards are untradable.",
-  "ends": "2027-01-14T08:59:00Z",
-  "starts": "2026-12-03T09:00:00Z",
-  "rewards": [
-   {
-    "kind": "player",
-    "rating": "88",
-    "pos": [
-     "CM",
-     "CDM",
-     "CAM"
-    ],
-    "name": "Frank Lampard",
-    "stats": [
-     [
-      "PAC",
-      "81"
-     ],
-     [
-      "SHO",
-      "90"
-     ],
-     [
-      "PAS",
-      "87"
-     ],
-     [
-      "DRI",
-      "85"
-     ],
-     [
-      "DEF",
-      "78"
-     ],
-     [
-      "PHY",
-      "80"
-     ]
-    ],
-    "label": "88 Frank Lampard (loan)",
-    "col": {
-     "header": "#54462b",
-     "name": "#54462b",
-     "attribute-values": "#54462b",
-     "chip-bg": "#dbdbdb"
-    }
-   },
-   {
-    "kind": "item",
-    "text": "300 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "POTY",
-    "desc": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Champions",
-    "desc": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     },
-     {
-      "kind": "item",
-      "text": "Abzeichen"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Golden Boot",
-    "desc": "Score 5 goals in the PL Barclaysmen Live Event with a player from France.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
      }
     ]
    }
@@ -2222,109 +2268,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "28",
-  "cat": "Grundlagen",
-  "catKey": "Foundations",
-  "title": "Totaler Fußball",
-  "desc": "Beweise dich, indem du jede Gruppe der Foundation-Aufgaben abschließt, und verdiene große Belohnungen. Alle Belohnungen sind nicht handelbar.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "player",
-    "rating": "82",
-    "pos": [
-     "ST"
-    ],
-    "name": "Charalampos Kostoulas",
-    "stats": [
-     [
-      "PAC",
-      "85"
-     ],
-     [
-      "SHO",
-      "79"
-     ],
-     [
-      "PAS",
-      "68"
-     ],
-     [
-      "DRI",
-      "81"
-     ],
-     [
-      "DEF",
-      "50"
-     ],
-     [
-      "PHY",
-      "79"
-     ]
-    ],
-    "label": "82 Charalampos Kostoulas",
-    "col": {
-     "header": "#fff6dd",
-     "name": "#fff6dd",
-     "attribute-values": "#fff6dd",
-     "chip-bg": "#05433e"
-    }
-   },
-   {
-    "kind": "pack",
-    "text": "Gold-Spielerpack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "„Rising Through the Ranks“ abschließen",
-    "desc": "Schließe die Aufgabengruppe „Rising Through the Ranks“ vollständig ab.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 82+"
-     },
-     {
-      "kind": "season",
-      "text": "100 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "„First Team Dreams“ abschließen",
-    "desc": "Schließe die Aufgabengruppe „First Team Dreams“ vollständig ab.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 3: Gold-Spieler 80+"
-     },
-     {
-      "kind": "season",
-      "text": "100 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "„The Journey Begins“ abschließen",
-    "desc": "Schließe die Aufgabengruppe „The Journey Begins“ vollständig ab.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 3: Gold-Spieler 75+"
-     },
-     {
-      "kind": "season",
-      "text": "100 Saisonpunkte"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "52",
   "cat": "Meisterschaft",
   "catKey": "Mastery",
@@ -2859,6 +2802,60 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "42",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Squad-Battles-Meilenstein",
+  "desc": "Die Herausforderung steht. Betritt den Platz in Squad Battles und kämpfe dich durch den Wettbewerb.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Großes Gold-Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 15",
+    "desc": "Spiele 15 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     },
+     {
+      "kind": "pack",
+      "text": "2× Spielerpack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
+    "rewards": [
+     {
+      "kind": "boost",
+      "text": "Münz-Boost"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "25",
   "cat": "Grundlagen",
   "catKey": "Foundations",
@@ -2977,60 +2974,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "42",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Squad-Battles-Meilenstein",
-  "desc": "Die Herausforderung steht. Betritt den Platz in Squad Battles und kämpfe dich durch den Wettbewerb.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Großes Gold-Pack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 15",
-    "desc": "Spiele 15 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     },
-     {
-      "kind": "pack",
-      "text": "2× Spielerpack"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "boost",
-      "text": "Münz-Boost"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "81",
   "cat": "Meilensteine",
   "catKey": "Milestones",
@@ -3137,6 +3080,109 @@ window.OBJECTIVES = [
        "attribute-values": "#fff6dd",
        "chip-bg": "#05433e"
       }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "cat": "Grundlagen",
+  "catKey": "Foundations",
+  "title": "Totaler Fußball",
+  "desc": "Beweise dich, indem du jede Gruppe der Foundation-Aufgaben abschließt, und verdiene große Belohnungen. Alle Belohnungen sind nicht handelbar.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "82",
+    "pos": [
+     "ST"
+    ],
+    "name": "Charalampos Kostoulas",
+    "stats": [
+     [
+      "PAC",
+      "85"
+     ],
+     [
+      "SHO",
+      "79"
+     ],
+     [
+      "PAS",
+      "68"
+     ],
+     [
+      "DRI",
+      "81"
+     ],
+     [
+      "DEF",
+      "50"
+     ],
+     [
+      "PHY",
+      "79"
+     ]
+    ],
+    "label": "82 Charalampos Kostoulas",
+    "col": {
+     "header": "#fff6dd",
+     "name": "#fff6dd",
+     "attribute-values": "#fff6dd",
+     "chip-bg": "#05433e"
+    }
+   },
+   {
+    "kind": "pack",
+    "text": "Gold-Spielerpack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "„Rising Through the Ranks“ abschließen",
+    "desc": "Schließe die Aufgabengruppe „Rising Through the Ranks“ vollständig ab.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 82+"
+     },
+     {
+      "kind": "season",
+      "text": "100 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "„First Team Dreams“ abschließen",
+    "desc": "Schließe die Aufgabengruppe „First Team Dreams“ vollständig ab.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 3: Gold-Spieler 80+"
+     },
+     {
+      "kind": "season",
+      "text": "100 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "„The Journey Begins“ abschließen",
+    "desc": "Schließe die Aufgabengruppe „The Journey Begins“ vollständig ab.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 3: Gold-Spieler 75+"
+     },
+     {
+      "kind": "season",
+      "text": "100 Saisonpunkte"
      }
     ]
    }
