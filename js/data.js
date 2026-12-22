@@ -1,4 +1,4 @@
-window.SNAPSHOT = '21. Dezember 2026';
+window.SNAPSHOT = '22. Dezember 2026';
 window.OBJECTIVES = [
  {
   "id": "291",
@@ -62,46 +62,109 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "285",
+  "id": "284",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
-  "title": "Winter Wonderland League Bonus Objective",
-  "desc": "Complete these Winter Wonderland League Bonus objectives to earn rewards. All rewards are untradeable.",
+  "title": "Winter Wonderland League Objective",
+  "desc": "Complete these Winter Wonderland League objectives to earn rewards. All rewards are untradeable.",
   "ends": "2026-12-25T18:59:00Z",
   "starts": "2026-12-18T19:00:00Z",
   "rewards": [
    {
-    "kind": "pack",
-    "text": "Winter Wildcards Guarantee Pack"
+    "kind": "player",
+    "rating": "89",
+    "pos": [
+     "CAM"
+    ],
+    "name": "Pablo Aimar",
+    "stats": [
+     [
+      "PAC",
+      "86"
+     ],
+     [
+      "SHO",
+      "84"
+     ],
+     [
+      "PAS",
+      "89"
+     ],
+     [
+      "DRI",
+      "90"
+     ],
+     [
+      "DEF",
+      "48"
+     ],
+     [
+      "PHY",
+      "67"
+     ]
+    ],
+    "label": "89 Pablo Aimar",
+    "col": {
+     "header": "#ffdf92",
+     "name": "#ffdf92",
+     "attribute-values": "#ffdf92",
+     "chip-bg": "#961d25"
+    }
+   },
+   {
+    "kind": "item",
+    "text": "250 PL Barclaysmen Tokens"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Score in 8",
-    "desc": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "title": "Tor in 14 Spielen",
+    "desc": "Score in 14 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "125 PL Barclaysmen Tokens"
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 84+"
      }
     ]
    },
    {
     "n": 2,
-    "title": "Score in 6",
-    "desc": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI.",
+    "title": "Tor in 12 Spielen",
+    "desc": "Score in 12 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 83+"
      }
     ]
    },
    {
     "n": 3,
-    "title": "Score in 3",
-    "desc": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "title": "Win 9",
+    "desc": "Win 9 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Score in 8",
+    "desc": "Score in 8 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "150 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Win 7",
+    "desc": "Win 7 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
       "kind": "pack",
@@ -110,53 +173,46 @@ window.OBJECTIVES = [
     ]
    },
    {
-    "n": 4,
+    "n": 6,
+    "title": "Score in 6",
+    "desc": "Score in 6 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Gewinne 5",
+    "desc": "Win 5 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "3× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Score in 3",
+    "desc": "Score in 3 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 9,
     "title": "Erzielle 1",
     "desc": "Score in 1 match in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "player",
-      "rating": "88",
-      "pos": [
-       "RW",
-       "RM",
-       "CAM",
-       "ST"
-      ],
-      "name": "Ángel Di María",
-      "stats": [
-       [
-        "PAC",
-        "87"
-       ],
-       [
-        "SHO",
-        "84"
-       ],
-       [
-        "PAS",
-        "86"
-       ],
-       [
-        "DRI",
-        "90"
-       ],
-       [
-        "DEF",
-        "46"
-       ],
-       [
-        "PHY",
-        "73"
-       ]
-      ],
-      "label": "88 Ángel Di María (loan)",
-      "col": {
-       "header": "#ffdf92",
-       "name": "#ffdf92",
-       "attribute-values": "#ffdf92",
-       "chip-bg": "#014332"
-      }
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 81+"
      }
     ]
    }
@@ -779,6 +835,107 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "285",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Winter Wonderland League Bonus Objective",
+  "desc": "Complete these Winter Wonderland League Bonus objectives to earn rewards. All rewards are untradeable.",
+  "ends": "2026-12-25T18:59:00Z",
+  "starts": "2026-12-18T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Winter Wildcards Guarantee Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Score in 8",
+    "desc": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "125 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Score in 6",
+    "desc": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Score in 3",
+    "desc": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Erzielle 1",
+    "desc": "Score in 1 match in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "player",
+      "rating": "88",
+      "pos": [
+       "RW",
+       "RM",
+       "CAM",
+       "ST"
+      ],
+      "name": "Ángel Di María",
+      "stats": [
+       [
+        "PAC",
+        "87"
+       ],
+       [
+        "SHO",
+        "84"
+       ],
+       [
+        "PAS",
+        "86"
+       ],
+       [
+        "DRI",
+        "90"
+       ],
+       [
+        "DEF",
+        "46"
+       ],
+       [
+        "PHY",
+        "73"
+       ]
+      ],
+      "label": "88 Ángel Di María (loan)",
+      "col": {
+       "header": "#ffdf92",
+       "name": "#ffdf92",
+       "attribute-values": "#ffdf92",
+       "chip-bg": "#014332"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "287",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
@@ -879,163 +1036,6 @@ window.OBJECTIVES = [
      {
       "kind": "item",
       "text": "25 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "284",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Winter Wonderland League Objective",
-  "desc": "Complete these Winter Wonderland League objectives to earn rewards. All rewards are untradeable.",
-  "ends": "2026-12-25T18:59:00Z",
-  "starts": "2026-12-18T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "player",
-    "rating": "89",
-    "pos": [
-     "CAM"
-    ],
-    "name": "Pablo Aimar",
-    "stats": [
-     [
-      "PAC",
-      "86"
-     ],
-     [
-      "SHO",
-      "84"
-     ],
-     [
-      "PAS",
-      "89"
-     ],
-     [
-      "DRI",
-      "90"
-     ],
-     [
-      "DEF",
-      "48"
-     ],
-     [
-      "PHY",
-      "67"
-     ]
-    ],
-    "label": "89 Pablo Aimar",
-    "col": {
-     "header": "#ffdf92",
-     "name": "#ffdf92",
-     "attribute-values": "#ffdf92",
-     "chip-bg": "#961d25"
-    }
-   },
-   {
-    "kind": "item",
-    "text": "250 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Tor in 14 Spielen",
-    "desc": "Score in 14 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 84+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Tor in 12 Spielen",
-    "desc": "Score in 12 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 83+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Win 9",
-    "desc": "Win 9 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Score in 8",
-    "desc": "Score in 8 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "150 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Win 7",
-    "desc": "Win 7 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "Score in 6",
-    "desc": "Score in 6 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 7,
-    "title": "Gewinne 5",
-    "desc": "Win 5 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "3× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 8,
-    "title": "Score in 3",
-    "desc": "Score in 3 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 9,
-    "title": "Erzielle 1",
-    "desc": "Score in 1 match in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 81+"
      }
     ]
    }
