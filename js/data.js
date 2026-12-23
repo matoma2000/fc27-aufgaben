@@ -1,4 +1,4 @@
-window.SNAPSHOT = '22. Dezember 2026';
+window.SNAPSHOT = '23. Dezember 2026';
 window.OBJECTIVES = [
  {
   "id": "291",
