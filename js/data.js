@@ -1,5 +1,592 @@
-window.SNAPSHOT = '24. Dezember 2026';
+window.SNAPSHOT = '25. Dezember 2026';
 window.OBJECTIVES = [
+ {
+  "id": "230",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Wochenaufgaben",
+  "desc": "Complete Weekly Objectives to earn !",
+  "ends": "2026-12-31T18:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "season",
+    "text": "1.000 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Erzielle 10",
+    "desc": "Score 10 goals in any FUT game mode using a player from Arsenal (Premier League).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "400 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Gewinne 10",
+    "desc": "Gewinne 10 Spiele in Squad Battles ab Semi-Pro (oder Rivals/Champions/Live Events/Rush).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "400 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 10",
+    "desc": "Absolviere 10 Spiele in Squad Battles auf beliebiger Schwierigkeit (oder Rush/Rivals).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "400 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Kaufe 10",
+    "desc": "Kaufe 10 Spieler-Items per „Sofort kaufen“ auf dem Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "400 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Stelle 10 ein",
+    "desc": "Stelle 10 Spieler-Items auf den Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "400 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "241",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Holiday Sweater Evolving - Stage 1",
+  "desc": "Equip the Holiday Sweaters Evolving - Stage 1 Kit and complete the objectives to earn additional .",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "Holiday Sweaters Kit 2"
+   },
+   {
+    "kind": "season",
+    "text": "100 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gewinne 3",
+    "desc": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "3 Tore",
+    "desc": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Play 3",
+    "desc": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "223",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Tagesaufgaben",
+  "desc": "Play, complete and earn  from daily objective every 24 hours!",
+  "ends": "2026-12-31T18:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "season",
+    "text": "10 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 1",
+    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "10 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Torerfolg",
+    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "10 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "289",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Frozen Frenzy",
+  "desc": "Keep your cool from the penalty spot! Take on the Frozen Frenzy challenges and score some frosty rewards. All rewards are untradable.",
+  "ends": "2026-12-26T18:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "2× Gold-Spielerpack 85+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Score in 6",
+    "desc": "Score at least 1 goal in 6 separate matches in the Winter Wildcards Frozen Frenzy Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Win 4",
+    "desc": "Win 4 matches in the Winter Wildcards Frozen Frenzy Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "75 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Win 2",
+    "desc": "Win 2 matches in the Winter Wildcards Frozen Frenzy Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Erzielle 1",
+    "desc": "Score 1 goal in the Winter Wildcards Frozen Frenzy Live Event.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Großes Silber-Pack"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "242",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Holiday Sweater Evolving - Stage 2",
+  "desc": "Equip the Holiday Sweaters Evolving - Stage 2 Kit and complete the objectives to earn additional .",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "Holiday Sweaters Kit 3"
+   },
+   {
+    "kind": "season",
+    "text": "100 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gewinne 3",
+    "desc": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "3 Tore",
+    "desc": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Play 3",
+    "desc": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "226",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Seasonal Objective",
+  "desc": "Complete Seasonal Objectives to earn !",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "season",
+    "text": "500 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Play 25",
+    "desc": "Play 25 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 20",
+    "desc": "Play 20 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 15",
+    "desc": "Play 15 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Spiele 10",
+    "desc": "Play 10 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Spiele 5",
+    "desc": "Play 5 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "243",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Holiday Sweater Evolving - Stage 3",
+  "desc": "Equip the Holiday Sweaters Evolving - Stage 3 Kit and complete the objectives to earn additional .",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "3× Gold-Spielerpack 84+"
+   },
+   {
+    "kind": "season",
+    "text": "350 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gewinne 3",
+    "desc": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "3 Tore",
+    "desc": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Play 3",
+    "desc": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+    "rewards": [
+     {
+      "kind": "season",
+      "text": "50 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "322",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Winter Wildcards Live Event Completionist",
+  "desc": "Complete all Winter Wildcards Live Event Objectives to earn your completionist rewards. All rewards are untradeable.",
+  "ends": "2027-01-01T18:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "86",
+    "pos": [
+     "LW",
+     "CDM",
+     "RM",
+     "CM"
+    ],
+    "name": "Rodrigo De Paul",
+    "stats": [
+     [
+      "PAC",
+      "86"
+     ],
+     [
+      "SHO",
+      "85"
+     ],
+     [
+      "PAS",
+      "85"
+     ],
+     [
+      "DRI",
+      "88"
+     ],
+     [
+      "DEF",
+      "78"
+     ],
+     [
+      "PHY",
+      "86"
+     ]
+    ],
+    "label": "86 Rodrigo De Paul",
+    "col": {
+     "header": "#ffdf92",
+     "name": "#ffdf92",
+     "attribute-values": "#ffdf92",
+     "chip-bg": "#961d25"
+    }
+   },
+   {
+    "kind": "item",
+    "text": "Positional Excellence"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Complete Snowball Brawl",
+    "desc": "Complete the Winter Wildcards Snowball Brawl Objective.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Complete Snowy Showoff",
+    "desc": "Complete the Winter Wildcards Snowy Showoff Objective.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     },
+     {
+      "kind": "item",
+      "text": "Winter Wildcards Premium Badge"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Complete Silver Stars",
+    "desc": "Complete the Winter Wildcards Silver Stars Objective.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Complete Frozen Frenzy",
+    "desc": "Complete the Winter Wildcards Frozen Frenzy Objective.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "215",
+  "cat": "Saison",
+  "catKey": "Seasonal",
+  "title": "Wöchentliche Rush-Punkte",
+  "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
+  "ends": "2026-12-31T18:59:00Z",
+  "starts": "2026-12-24T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "100 PL Barclaysmen Tokens"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "35.000 Rush-Punkte",
+    "desc": "Erreiche 35.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "60 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "25.000 Rush-Punkte",
+    "desc": "Erreiche 25.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "20.000 Rush-Punkte",
+    "desc": "Erreiche 20.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "40 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "10.000 Rush-Punkte",
+    "desc": "Erreiche 10.000 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "30 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "2.500 Rush-Punkte",
+    "desc": "Erreiche 2.500 Punkte, indem du Boni in Rush abschließt.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "20 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
  {
   "id": "298",
   "cat": "Saison",
@@ -157,50 +744,48 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "281",
+  "id": "284",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
-  "title": "Ultimate Gauntlet 6",
-  "desc": "Complete 8 of 10 challenges in the Ultimate Gauntlet 6 and earn exclusive rewards! All rewards are untradable.",
+  "title": "Winter Wonderland League Objective",
+  "desc": "Complete these Winter Wonderland League objectives to earn rewards. All rewards are untradeable.",
   "ends": "2026-12-25T18:59:00Z",
   "starts": "2026-12-18T19:00:00Z",
   "rewards": [
    {
     "kind": "player",
-    "rating": "87",
+    "rating": "89",
     "pos": [
-     "CM",
-     "CDM",
      "CAM"
     ],
-    "name": "Éverton Ribeiro",
+    "name": "Pablo Aimar",
     "stats": [
      [
       "PAC",
-      "83"
+      "86"
      ],
      [
       "SHO",
-      "87"
+      "84"
      ],
      [
       "PAS",
-      "90"
-     ],
-     [
-      "DRI",
       "89"
      ],
      [
+      "DRI",
+      "90"
+     ],
+     [
       "DEF",
-      "80"
+      "48"
      ],
      [
       "PHY",
-      "80"
+      "67"
      ]
     ],
-    "label": "87 Éverton Ribeiro",
+    "label": "89 Pablo Aimar",
     "col": {
      "header": "#ffdf92",
      "name": "#ffdf92",
@@ -211,39 +796,13 @@ window.OBJECTIVES = [
    {
     "kind": "item",
     "text": "250 PL Barclaysmen Tokens"
-   },
-   {
-    "kind": "pack",
-    "text": "4× Gold-Spielerpack 85+"
    }
   ],
   "tasks": [
    {
     "n": 1,
     "title": "Tor in 14 Spielen",
-    "desc": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 6.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Tor in 10 Spielen",
-    "desc": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 6.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Zweimal perfekt",
-    "desc": "Win all 3 matches in a single Ultimate Gauntlet 6 round, twice.",
+    "desc": "Score in 14 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
       "kind": "pack",
@@ -252,9 +811,9 @@ window.OBJECTIVES = [
     ]
    },
    {
-    "n": 4,
-    "title": "Perfekte Runde",
-    "desc": "Win all 3 matches in a single Ultimate Gauntlet 6 round.",
+    "n": 2,
+    "title": "Tor in 12 Spielen",
+    "desc": "Score in 12 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
       "kind": "pack",
@@ -263,20 +822,42 @@ window.OBJECTIVES = [
     ]
    },
    {
-    "n": 5,
-    "title": "A Pair of Doubles",
-    "desc": "Win at least 2 matches in a single Ultimate Gauntlet 6 round, twice.",
+    "n": 3,
+    "title": "Win 9",
+    "desc": "Win 9 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Score in 8",
+    "desc": "Score in 8 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
       "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
+      "text": "150 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Win 7",
+    "desc": "Win 7 separate matches in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 82+"
      }
     ]
    },
    {
     "n": 6,
-    "title": "Doubles",
-    "desc": "Win at least 2 matches in a single Ultimate Gauntlet 6 round.",
+    "title": "Score in 6",
+    "desc": "Score in 6 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
       "kind": "item",
@@ -286,49 +867,77 @@ window.OBJECTIVES = [
    },
    {
     "n": 7,
-    "title": "Gewinne 3",
-    "desc": "Win 3 matches in the Ultimate Gauntlet 6.",
+    "title": "Gewinne 5",
+    "desc": "Win 5 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     },
-     {
       "kind": "pack",
-      "text": "2× Gold-Spielerpack 83+"
+      "text": "3× Gold-Spielerpack 82+"
      }
     ]
    },
    {
     "n": 8,
-    "title": "Gewinne 1",
-    "desc": "Win 1 match in the Ultimate Gauntlet 6.",
+    "title": "Score in 3",
+    "desc": "Score in 3 separate matches in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "pack",
-      "text": "10× Gold-Spielerpack 78+"
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
      }
     ]
    },
    {
     "n": 9,
-    "title": "Tor in 4 Spielen",
-    "desc": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 6.",
+    "title": "Erzielle 1",
+    "desc": "Score in 1 match in the Winter Wonderland League.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 81+"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "290",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Winter Wildcards Daily Play",
+  "desc": "Complete the Winter Wildcards Daily Play objectives to earn rewards! All rewards are untradeable.",
+  "ends": "2026-12-25T18:59:00Z",
+  "starts": "2026-12-18T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "25 PL Barclaysmen Tokens"
+   },
+   {
+    "kind": "season",
+    "text": "50 Saisonpunkte"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "2 Tore",
+    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "style",
+      "text": "Hunter"
      }
     ]
    },
    {
-    "n": 10,
-    "title": "Erzielle 1",
-    "desc": "Score 1 goal in the Ultimate Gauntlet 6.",
+    "n": 2,
+    "title": "Gewinne 1",
+    "desc": "Win 1 match in any FUT game mode.",
     "rewards": [
      {
-      "kind": "item",
-      "text": "80 PL Barclaysmen Tokens"
+      "kind": "style",
+      "text": "Shadow"
      }
     ]
    }
@@ -548,6 +1157,391 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "287",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Into the Blizzard",
+  "desc": "Brave the elements. Thread icy passes, unleash shattering strikes, hold your ground to conquer the storm and earn a sleighful of rewards. All rewards are untradeable.",
+  "ends": "2027-01-01T18:59:00Z",
+  "starts": "2026-12-18T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "200 PL Barclaysmen Tokens"
+   },
+   {
+    "kind": "item",
+    "text": "Winter Wildcards Premium Badge"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Shatter the Ice",
+    "desc": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "80 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Snowed In",
+    "desc": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "75 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Crystal Finish",
+    "desc": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "75 PL Barclaysmen Tokens"
+     },
+     {
+      "kind": "item",
+      "text": "Prism Lights"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Through the Crevasse",
+    "desc": "Assist 25 goals with a ground through ball in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "40 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Snowball Roll",
+    "desc": "Score 25 low-driven goals in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     },
+     {
+      "kind": "item",
+      "text": "Magnetic Boot"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Ice Cold Passing",
+    "desc": "Assist at least 1 goal in 30 separate matches in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "50 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Avalanche of Goals",
+    "desc": "Score 60 goals in any FUT game mode.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "25 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "281",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Ultimate Gauntlet 6",
+  "desc": "Complete 8 of 10 challenges in the Ultimate Gauntlet 6 and earn exclusive rewards! All rewards are untradable.",
+  "ends": "2026-12-25T18:59:00Z",
+  "starts": "2026-12-18T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "87",
+    "pos": [
+     "CM",
+     "CDM",
+     "CAM"
+    ],
+    "name": "Éverton Ribeiro",
+    "stats": [
+     [
+      "PAC",
+      "83"
+     ],
+     [
+      "SHO",
+      "87"
+     ],
+     [
+      "PAS",
+      "90"
+     ],
+     [
+      "DRI",
+      "89"
+     ],
+     [
+      "DEF",
+      "80"
+     ],
+     [
+      "PHY",
+      "80"
+     ]
+    ],
+    "label": "87 Éverton Ribeiro",
+    "col": {
+     "header": "#ffdf92",
+     "name": "#ffdf92",
+     "attribute-values": "#ffdf92",
+     "chip-bg": "#961d25"
+    }
+   },
+   {
+    "kind": "item",
+    "text": "250 PL Barclaysmen Tokens"
+   },
+   {
+    "kind": "pack",
+    "text": "4× Gold-Spielerpack 85+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Tor in 14 Spielen",
+    "desc": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Tor in 10 Spielen",
+    "desc": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Zweimal perfekt",
+    "desc": "Win all 3 matches in a single Ultimate Gauntlet 6 round, twice.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 84+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Perfekte Runde",
+    "desc": "Win all 3 matches in a single Ultimate Gauntlet 6 round.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 83+"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "A Pair of Doubles",
+    "desc": "Win at least 2 matches in a single Ultimate Gauntlet 6 round, twice.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Doubles",
+    "desc": "Win at least 2 matches in a single Ultimate Gauntlet 6 round.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Gewinne 3",
+    "desc": "Win 3 matches in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     },
+     {
+      "kind": "pack",
+      "text": "2× Gold-Spielerpack 83+"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Gewinne 1",
+    "desc": "Win 1 match in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "10× Gold-Spielerpack 78+"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Tor in 4 Spielen",
+    "desc": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Erzielle 1",
+    "desc": "Score 1 goal in the Ultimate Gauntlet 6.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "80 PL Barclaysmen Tokens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "285",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Winter Wonderland League Bonus Objective",
+  "desc": "Complete these Winter Wonderland League Bonus objectives to earn rewards. All rewards are untradeable.",
+  "ends": "2026-12-25T18:59:00Z",
+  "starts": "2026-12-18T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Winter Wildcards Guarantee Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Score in 8",
+    "desc": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "125 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Score in 6",
+    "desc": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "100 PL Barclaysmen Tokens"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Score in 3",
+    "desc": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "5× Gold-Spielerpack 82+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Erzielle 1",
+    "desc": "Score in 1 match in the Winter Wonderland League.",
+    "rewards": [
+     {
+      "kind": "player",
+      "rating": "88",
+      "pos": [
+       "RW",
+       "RM",
+       "CAM",
+       "ST"
+      ],
+      "name": "Ángel Di María",
+      "stats": [
+       [
+        "PAC",
+        "87"
+       ],
+       [
+        "SHO",
+        "84"
+       ],
+       [
+        "PAS",
+        "86"
+       ],
+       [
+        "DRI",
+        "90"
+       ],
+       [
+        "DEF",
+        "46"
+       ],
+       [
+        "PHY",
+        "73"
+       ]
+      ],
+      "label": "88 Ángel Di María (loan)",
+      "col": {
+       "header": "#ffdf92",
+       "name": "#ffdf92",
+       "attribute-values": "#ffdf92",
+       "chip-bg": "#014332"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "294",
   "cat": "Kampagnen",
   "catKey": "Campaigns",
@@ -724,596 +1718,6 @@ window.OBJECTIVES = [
      {
       "kind": "pack",
       "text": "3× Gold-Spielerpack 78+"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "290",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Winter Wildcards Daily Play",
-  "desc": "Complete the Winter Wildcards Daily Play objectives to earn rewards! All rewards are untradeable.",
-  "ends": "2026-12-25T18:59:00Z",
-  "starts": "2026-12-18T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "25 PL Barclaysmen Tokens"
-   },
-   {
-    "kind": "season",
-    "text": "50 Saisonpunkte"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "2 Tore",
-    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "style",
-      "text": "Hunter"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Gewinne 1",
-    "desc": "Win 1 match in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "style",
-      "text": "Shadow"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "287",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Into the Blizzard",
-  "desc": "Brave the elements. Thread icy passes, unleash shattering strikes, hold your ground to conquer the storm and earn a sleighful of rewards. All rewards are untradeable.",
-  "ends": "2027-01-01T18:59:00Z",
-  "starts": "2026-12-18T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "200 PL Barclaysmen Tokens"
-   },
-   {
-    "kind": "item",
-    "text": "Winter Wildcards Premium Badge"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Shatter the Ice",
-    "desc": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "80 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Snowed In",
-    "desc": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "75 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Crystal Finish",
-    "desc": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "75 PL Barclaysmen Tokens"
-     },
-     {
-      "kind": "item",
-      "text": "Prism Lights"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Through the Crevasse",
-    "desc": "Assist 25 goals with a ground through ball in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "40 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Snowball Roll",
-    "desc": "Score 25 low-driven goals in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     },
-     {
-      "kind": "item",
-      "text": "Magnetic Boot"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "Ice Cold Passing",
-    "desc": "Assist at least 1 goal in 30 separate matches in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 7,
-    "title": "Avalanche of Goals",
-    "desc": "Score 60 goals in any FUT game mode.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "25 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "284",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Winter Wonderland League Objective",
-  "desc": "Complete these Winter Wonderland League objectives to earn rewards. All rewards are untradeable.",
-  "ends": "2026-12-25T18:59:00Z",
-  "starts": "2026-12-18T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "player",
-    "rating": "89",
-    "pos": [
-     "CAM"
-    ],
-    "name": "Pablo Aimar",
-    "stats": [
-     [
-      "PAC",
-      "86"
-     ],
-     [
-      "SHO",
-      "84"
-     ],
-     [
-      "PAS",
-      "89"
-     ],
-     [
-      "DRI",
-      "90"
-     ],
-     [
-      "DEF",
-      "48"
-     ],
-     [
-      "PHY",
-      "67"
-     ]
-    ],
-    "label": "89 Pablo Aimar",
-    "col": {
-     "header": "#ffdf92",
-     "name": "#ffdf92",
-     "attribute-values": "#ffdf92",
-     "chip-bg": "#961d25"
-    }
-   },
-   {
-    "kind": "item",
-    "text": "250 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Tor in 14 Spielen",
-    "desc": "Score in 14 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 84+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Tor in 12 Spielen",
-    "desc": "Score in 12 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 83+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Win 9",
-    "desc": "Win 9 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Score in 8",
-    "desc": "Score in 8 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "150 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Win 7",
-    "desc": "Win 7 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "Score in 6",
-    "desc": "Score in 6 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 7,
-    "title": "Gewinne 5",
-    "desc": "Win 5 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "3× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 8,
-    "title": "Score in 3",
-    "desc": "Score in 3 separate matches in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 9,
-    "title": "Erzielle 1",
-    "desc": "Score in 1 match in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 81+"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "285",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Winter Wonderland League Bonus Objective",
-  "desc": "Complete these Winter Wonderland League Bonus objectives to earn rewards. All rewards are untradeable.",
-  "ends": "2026-12-25T18:59:00Z",
-  "starts": "2026-12-18T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Winter Wildcards Guarantee Pack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Score in 8",
-    "desc": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "125 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Score in 6",
-    "desc": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Score in 3",
-    "desc": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "5× Gold-Spielerpack 82+"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Erzielle 1",
-    "desc": "Score in 1 match in the Winter Wonderland League.",
-    "rewards": [
-     {
-      "kind": "player",
-      "rating": "88",
-      "pos": [
-       "RW",
-       "RM",
-       "CAM",
-       "ST"
-      ],
-      "name": "Ángel Di María",
-      "stats": [
-       [
-        "PAC",
-        "87"
-       ],
-       [
-        "SHO",
-        "84"
-       ],
-       [
-        "PAS",
-        "86"
-       ],
-       [
-        "DRI",
-        "90"
-       ],
-       [
-        "DEF",
-        "46"
-       ],
-       [
-        "PHY",
-        "73"
-       ]
-      ],
-      "label": "88 Ángel Di María (loan)",
-      "col": {
-       "header": "#ffdf92",
-       "name": "#ffdf92",
-       "attribute-values": "#ffdf92",
-       "chip-bg": "#014332"
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "229",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "Wochenaufgaben",
-  "desc": "Complete Weekly Objectives to earn !",
-  "ends": "2026-12-24T18:59:00Z",
-  "starts": "2026-12-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "season",
-    "text": "750 Saisonpunkte"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Erzielle 10",
-    "desc": "Score 10 goals in any FUT game mode using a player from Chelsea (Premier League).",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Gewinne 10",
-    "desc": "Gewinne 10 Spiele in Squad Battles ab Semi-Pro (oder Rivals/Champions/Live Events/Rush).",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 10",
-    "desc": "Absolviere 10 Spiele in Squad Battles auf beliebiger Schwierigkeit (oder Rush/Rivals).",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Kaufe 10",
-    "desc": "Kaufe 10 Spieler-Items per „Sofort kaufen“ auf dem Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Stelle 10 ein",
-    "desc": "Stelle 10 Spieler-Items auf den Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "222",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "Tagesaufgaben",
-  "desc": "Play, complete and earn  from daily objective every 24 hours!",
-  "ends": "2026-12-24T18:59:00Z",
-  "starts": "2026-12-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "season",
-    "text": "10 Saisonpunkte"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 1",
-    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "10 Saisonpunkte"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Torerfolg",
-    "desc": "Erzielle 2 Tore in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "season",
-      "text": "10 Saisonpunkte"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "214",
-  "cat": "Saison",
-  "catKey": "Seasonal",
-  "title": "Wöchentliche Rush-Punkte",
-  "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
-  "ends": "2026-12-24T18:59:00Z",
-  "starts": "2026-12-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "100 PL Barclaysmen Tokens"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "35.000 Rush-Punkte",
-    "desc": "Erreiche 35.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "60 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "25.000 Rush-Punkte",
-    "desc": "Erreiche 25.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "50 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "20.000 Rush-Punkte",
-    "desc": "Erreiche 20.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "40 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "10.000 Rush-Punkte",
-    "desc": "Erreiche 10.000 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "30 PL Barclaysmen Tokens"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "2.500 Rush-Punkte",
-    "desc": "Erreiche 2.500 Punkte, indem du Boni in Rush abschließt.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "20 PL Barclaysmen Tokens"
      }
     ]
    }
@@ -1680,6 +2084,94 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "270",
+  "cat": "Kampagnen",
+  "catKey": "Campaigns",
+  "title": "Season 3 PL Barclaysmen Tiered Objective",
+  "desc": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
+  "ends": "2027-01-14T08:59:00Z",
+  "starts": "2026-12-03T09:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "No reward listed"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Tier 5",
+    "desc": "Reach 150,000 Points in the Premier League Barclaysmen Live Event.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 Of 3 88+ Pl Barclaysmen Player Pick"
+     },
+     {
+      "kind": "item",
+      "text": "PL Barclaysmen: Still Got It"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Tier 4",
+    "desc": "Reach 130,000 Points in the Premier League Barclaysmen Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "PL Barclaysmen: Still Got It"
+     },
+     {
+      "kind": "pick",
+      "text": "1 Of 3 Pl Barclaysmen Player Pick"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Tier 3",
+    "desc": "Reach 110,000 Points in the Premier League Barclaysmen Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "PL Barclaysmen: Still Got It"
+     },
+     {
+      "kind": "pick",
+      "text": "1 Of 2 Pl Barclaysmen Player Pick"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Tier 2",
+    "desc": "Reach 40,000 Points in the Premier League Barclaysmen Live Event.",
+    "rewards": [
+     {
+      "kind": "item",
+      "text": "PL Barclaysmen: Still Got It"
+     },
+     {
+      "kind": "pack",
+      "text": "PL Barclaysmen Guarantee Pack"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Tier 1",
+    "desc": "Reach 17,500 Points in the Premier League Barclaysmen Live Event.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Max. 89 PL Barclaysmen Guarantee Pack"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "246",
   "cat": "Saison",
   "catKey": "Seasonal",
@@ -1821,94 +2313,6 @@ window.OBJECTIVES = [
      {
       "kind": "item",
       "text": "100 PL Barclaysmen Tokens"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "270",
-  "cat": "Kampagnen",
-  "catKey": "Campaigns",
-  "title": "Season 3 PL Barclaysmen Tiered Objective",
-  "desc": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
-  "ends": "2027-01-14T08:59:00Z",
-  "starts": "2026-12-03T09:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "No reward listed"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Tier 5",
-    "desc": "Reach 150,000 Points in the Premier League Barclaysmen Live Event.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 Of 3 88+ Pl Barclaysmen Player Pick"
-     },
-     {
-      "kind": "item",
-      "text": "PL Barclaysmen: Still Got It"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Tier 4",
-    "desc": "Reach 130,000 Points in the Premier League Barclaysmen Live Event.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "PL Barclaysmen: Still Got It"
-     },
-     {
-      "kind": "pick",
-      "text": "1 Of 3 Pl Barclaysmen Player Pick"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Tier 3",
-    "desc": "Reach 110,000 Points in the Premier League Barclaysmen Live Event.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "PL Barclaysmen: Still Got It"
-     },
-     {
-      "kind": "pick",
-      "text": "1 Of 2 Pl Barclaysmen Player Pick"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Tier 2",
-    "desc": "Reach 40,000 Points in the Premier League Barclaysmen Live Event.",
-    "rewards": [
-     {
-      "kind": "item",
-      "text": "PL Barclaysmen: Still Got It"
-     },
-     {
-      "kind": "pack",
-      "text": "PL Barclaysmen Guarantee Pack"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Tier 1",
-    "desc": "Reach 17,500 Points in the Premier League Barclaysmen Live Event.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Max. 89 PL Barclaysmen Guarantee Pack"
      }
     ]
    }
@@ -2369,106 +2773,211 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "26",
-  "cat": "Grundlagen",
-  "catKey": "Foundations",
-  "title": "First Team Dreams",
-  "desc": "Schließe diese SBCs (Spielerbau-Aufgaben) ab, um Belohnungen zu verdienen und dein Team zu verbessern. Alle Belohnungen sind nicht handelbar.",
+  "id": "58",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Tore-und-Vorlagen-Meisterschaft",
+  "desc": "Sammle Tore und Vorlagen und werde Tor-&-Vorlagen-Meister!",
   "ends": "2031-10-01T18:59:00Z",
   "starts": "2026-08-17T19:00:00Z",
   "rewards": [
    {
-    "kind": "player",
-    "rating": "81",
-    "pos": [
-     "LB",
-     "RM",
-     "LM",
-     "RW"
-    ],
-    "name": "Keane Lewis-Potter",
-    "stats": [
-     [
-      "PAC",
-      "81"
-     ],
-     [
-      "SHO",
-      "74"
-     ],
-     [
-      "PAS",
-      "78"
-     ],
-     [
-      "DRI",
-      "82"
-     ],
-     [
-      "DEF",
-      "76"
-     ],
-     [
-      "PHY",
-      "70"
-     ]
-    ],
-    "label": "81 Keane Lewis-Potter",
-    "col": {
-     "header": "#fff6dd",
-     "name": "#fff6dd",
-     "attribute-values": "#fff6dd",
-     "chip-bg": "#05433e"
-    }
+    "kind": "item",
+    "text": "Stadion-Trophäe"
    },
    {
-    "kind": "style",
-    "text": "Engine"
+    "kind": "item",
+    "text": "Stadion-Trophäe"
+   },
+   {
+    "kind": "pack",
+    "text": "Riesiges Gold-Pack"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Gezielte Investitionen",
-    "desc": "Schließe 3 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
+    "title": "50 Flanken-Vorlagen",
+    "desc": "Gib 50 Vorlagen per Flanke in einem beliebigen FUT-Spielmodus.",
     "rewards": [
      {
-      "kind": "pick",
-      "text": "1 aus 2: Gold-Spieler 78+"
-     },
-     {
-      "kind": "season",
-      "text": "200 Saisonpunkte"
+      "kind": "coins",
+      "text": "10.000 Münzen"
      }
     ]
    },
    {
     "n": 2,
-    "title": "Aufsteigen durch Handeln",
-    "desc": "Schließe die SBC-Gruppe „Bronze-Upgrade“ ab.",
+    "title": "50 direkte Freistöße",
+    "desc": "Erzielle 50 direkte Freistoßtore in einem beliebigen FUT-Spielmodus.",
     "rewards": [
      {
-      "kind": "pack",
-      "text": "Jumbo Silber-Pack"
-     },
-     {
-      "kind": "style",
-      "text": "Deadeye"
+      "kind": "coins",
+      "text": "10.000 Münzen"
      }
     ]
    },
    {
     "n": 3,
-    "title": "Spieler kommen, Spieler gehen",
-    "desc": "Schließe die SBC-Gruppe „Intro to Streamlined SBCs“ ab.",
+    "title": "500 Tore",
+    "desc": "Erzielle 500 Tore in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "boost",
+      "text": "Münz-Boost"
+     },
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 80+"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "100 Tore",
+    "desc": "Erzielle 100 Tore in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "2× Gold-Spielerpack 75+"
+     },
+     {
+      "kind": "coins",
+      "text": "2.500 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "500 Vorlagen",
+    "desc": "Gib 500 Vorlagen in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "boost",
+      "text": "Münz-Boost"
+     },
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 80+"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "100 Vorlagen",
+    "desc": "Gib 100 Vorlagen in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "2× Gold-Spielerpack 75+"
+     },
+     {
+      "kind": "coins",
+      "text": "2.500 Münzen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "59",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Erstbesitz-Meisterschaft",
+  "desc": "Stelle einen Kader aus Erstbesitz-Spielern (aus Packs, Aufgaben und SBCs) zusammen und schließe diese Meilensteine ab!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Riesiges Gold-Pack"
+   },
+   {
+    "kind": "coins",
+    "text": "10.000 Münzen"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Erstbesitz: 100 Siege",
+    "desc": "Gewinne 100 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "10× Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Erstbesitz: 50 Siege",
+    "desc": "Gewinne 50 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "7× Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Erstbesitz: 25 Siege",
+    "desc": "Gewinne 25 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
+    "rewards": [
+     {
+      "kind": "coins",
+      "text": "10.000 Münzen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "48",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Live-Events-Meilenstein",
+  "desc": "Mach dich mit den Live-Events-Spielen vertraut.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pick",
+    "text": "1 aus 2: Gold-Spieler 80+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 20",
+    "desc": "Spiele 20 Live-Events-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Kleines Gold-Spielerpack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Live-Events-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Jumbo Gold-Pack"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Live-Events-Spiele.",
     "rewards": [
      {
       "kind": "pick",
-      "text": "1 aus 2: Premier-League-Gold-Spieler 77+"
-     },
-     {
-      "kind": "season",
-      "text": "200 Saisonpunkte"
+      "text": "1 aus 3: Gold-Spieler 79+"
      }
     ]
    }
@@ -2536,413 +3045,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "56",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Spielerbau-Meisterschaft",
-  "desc": "Arbeite dich zum SBC-Meister (Spielerbau) hoch!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "Stadion-Trophäe"
-   },
-   {
-    "kind": "pack",
-    "text": "2× Gold-Spielerpack 83+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "250 SBCs",
-    "desc": "Schließe 250 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "10× Gold-Spielerpack 80+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "100 SBCs",
-    "desc": "Schließe 100 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "7× Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "50 SBCs",
-    "desc": "Schließe 50 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Jumbo Gold-Pack"
-     },
-     {
-      "kind": "coins",
-      "text": "2.500 Münzen"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "55",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Transfermarkt-Meisterschaft",
-  "desc": "Handle dich zur Transfermarkt-Meisterschaft!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "item",
-    "text": "Stadion-Trophäe"
-   },
-   {
-    "kind": "pack",
-    "text": "2× Gold-Spielerpack 82+"
-   },
-   {
-    "kind": "coins",
-    "text": "10.000 Münzen"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "1.000 einstellen",
-    "desc": "Stelle 1.000 Spieler auf den Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "3× Gold-Spielerpack 81+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "500 einstellen",
-    "desc": "Stelle 500 Spieler auf den Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 80+"
-     },
-     {
-      "kind": "coins",
-      "text": "2.500 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "250 einstellen",
-    "desc": "Stelle 250 Spieler auf den Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "coins",
-      "text": "5.000 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "1.000× Sofort kaufen",
-    "desc": "Kaufe 1.000 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "3× Gold-Spielerpack 81+"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "500× Sofort kaufen",
-    "desc": "Kaufe 500 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 80+"
-     },
-     {
-      "kind": "coins",
-      "text": "2.500 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "250× Sofort kaufen",
-    "desc": "Kaufe 250 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
-    "rewards": [
-     {
-      "kind": "coins",
-      "text": "5.000 Münzen"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "48",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Live-Events-Meilenstein",
-  "desc": "Mach dich mit den Live-Events-Spielen vertraut.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pick",
-    "text": "1 aus 2: Gold-Spieler 80+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 20",
-    "desc": "Spiele 20 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Kleines Gold-Spielerpack"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Jumbo Gold-Pack"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 3: Gold-Spieler 79+"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "59",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Erstbesitz-Meisterschaft",
-  "desc": "Stelle einen Kader aus Erstbesitz-Spielern (aus Packs, Aufgaben und SBCs) zusammen und schließe diese Meilensteine ab!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Riesiges Gold-Pack"
-   },
-   {
-    "kind": "coins",
-    "text": "10.000 Münzen"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Erstbesitz: 100 Siege",
-    "desc": "Gewinne 100 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "10× Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Erstbesitz: 50 Siege",
-    "desc": "Gewinne 50 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "7× Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Erstbesitz: 25 Siege",
-    "desc": "Gewinne 25 Spiele in einem beliebigen FUT-Spielmodus mit einer Startelf aus Erstbesitz-Spielern (First Owned).",
-    "rewards": [
-     {
-      "kind": "coins",
-      "text": "10.000 Münzen"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "54",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Squad-Battles-Meisterschaft",
-  "desc": "Kämpfe das ganze Jahr weiter, um zu beweisen, dass du ein Squad-Battles-Meister bist!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Riesiges Gold-Pack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Gewinne 100",
-    "desc": "Gewinne 100 Squad-Battles-Spiele ab Semi-Pro.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 84+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Gewinne 50",
-    "desc": "Gewinne 50 Squad-Battles-Spiele ab Semi-Pro.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Großes Gold-Pack"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Gewinne 25",
-    "desc": "Gewinne 25 Squad-Battles-Spiele ab Semi-Pro.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Kleines Gold-Spielerpack"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "27",
-  "cat": "Grundlagen",
-  "catKey": "Foundations",
-  "title": "Rising Through the Ranks",
-  "desc": "Jeder gute Club braucht Feinschliff auf und neben dem Platz. Schließe diese Wartungs-Aufgaben ab, um Belohnungen zu verdienen. Alle Belohnungen sind nicht handelbar.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "2× Premier-League-Gold-Spielerpack 80–83"
-   },
-   {
-    "kind": "access",
-    "text": "Transfermarkt-Zugang"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Verbrauchs-Fieber",
-    "desc": "Wende ein Verbrauchs-Item (Consumable) an.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Kleines Silber-Spielerpack"
-     },
-     {
-      "kind": "coins",
-      "text": "200 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Stil und Substanz",
-    "desc": "Wende ein Chemie-Stil-Item an.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Verbrauchs-Pack"
-     },
-     {
-      "kind": "coins",
-      "text": "200 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Passende Formation",
-    "desc": "Ändere die Formation deines Clubs.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Kleines Silber-Spielerpack"
-     },
-     {
-      "kind": "coins",
-      "text": "200 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 4,
-    "title": "Für Club und Wappen",
-    "desc": "Ändere den Namen deines Clubs.",
-    "rewards": [
-     {
-      "kind": "style",
-      "text": "Sentinel"
-     },
-     {
-      "kind": "coins",
-      "text": "200 Münzen"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "title": "Spiele 1",
-    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 2: Premier-League-Gold-Spieler 79+"
-     },
-     {
-      "kind": "season",
-      "text": "250 Saisonpunkte"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "49",
   "cat": "Meilensteine",
   "catKey": "Milestones",
@@ -2987,168 +3089,6 @@ window.OBJECTIVES = [
      {
       "kind": "pick",
       "text": "1 aus 3: Gold-Spieler 79+"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "44",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Champions-Meilenstein",
-  "desc": "Jede Legende hat einen Anfang. Steig in Champions ein und beginne deinen Weg zur goldenen G.O.A.T.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "coins",
-    "text": "5.000 Münzen"
-   },
-   {
-    "kind": "pack",
-    "text": "Gold-Spielerpack 81+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 15",
-    "desc": "Spiele 15 Champions-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "4× Gold-Spielerpack 81+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Champions-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75–83"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Champions-Spiele.",
-    "rewards": [
-     {
-      "kind": "boost",
-      "text": "Münz-Boost"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "43",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Rivals-Meilenstein",
-  "desc": "Der ultimative Test deines Könnens wartet in Division Rivals. Tritt gegen die Konkurrenz an und geh als Sieger hervor.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "2× Gold-Spielerpack 82+"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 15",
-    "desc": "Spiele 15 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "coins",
-      "text": "5.000 Münzen"
-     },
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 2: Gold-Spieler 78+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "pick",
-      "text": "1 aus 2: Gold-Spieler 77+"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "42",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Squad-Battles-Meilenstein",
-  "desc": "Die Herausforderung steht. Betritt den Platz in Squad Battles und kämpfe dich durch den Wettbewerb.",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Großes Gold-Pack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Spiele 15",
-    "desc": "Spiele 15 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     },
-     {
-      "kind": "pack",
-      "text": "2× Spielerpack"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
-    "rewards": [
-     {
-      "kind": "boost",
-      "text": "Münz-Boost"
      }
     ]
    }
@@ -3296,106 +3236,6 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "57",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Live-Events-Meisterschaft",
-  "desc": "Erlebe das Siegergefühl in Live-Events-Spielen!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Riesiges Gold-Pack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Gewinne 100",
-    "desc": "Gewinne 100 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 84+"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Gewinne 50",
-    "desc": "Gewinne 50 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Großes Gold-Pack"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Gewinne 25",
-    "desc": "Gewinne 25 Live-Events-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Kleines Gold-Spielerpack"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "53",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Rivals-Meisterschaft",
-  "desc": "Schlag deine Rivalen und beweise, dass du die G.O.A.T. bist!",
-  "ends": "2031-10-01T18:59:00Z",
-  "starts": "2026-08-17T19:00:00Z",
-  "rewards": [
-   {
-    "kind": "pack",
-    "text": "Großes Gold-Spielerpack"
-   }
-  ],
-  "tasks": [
-   {
-    "n": 1,
-    "title": "Gewinne 100",
-    "desc": "Gewinne 100 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Riesiges Gold-Pack"
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "title": "Gewinne 50",
-    "desc": "Gewinne 50 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "10× Gold-Spielerpack 78+"
-     }
-    ]
-   },
-   {
-    "n": 3,
-    "title": "Gewinne 25",
-    "desc": "Gewinne 25 Rivals-Spiele.",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "Großes Gold-Pack"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "46",
   "cat": "Meilensteine",
   "catKey": "Milestones",
@@ -3454,62 +3294,150 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "52",
-  "cat": "Meisterschaft",
-  "catKey": "Mastery",
-  "title": "Champions-Meisterschaft",
-  "desc": "Die Bühne ist bereitet! Zeig allen, dass du das Zeug zur goldenen G.O.A.T. hast!",
+  "id": "27",
+  "cat": "Grundlagen",
+  "catKey": "Foundations",
+  "title": "Rising Through the Ranks",
+  "desc": "Jeder gute Club braucht Feinschliff auf und neben dem Platz. Schließe diese Wartungs-Aufgaben ab, um Belohnungen zu verdienen. Alle Belohnungen sind nicht handelbar.",
   "ends": "2031-10-01T18:59:00Z",
   "starts": "2026-08-17T19:00:00Z",
   "rewards": [
    {
-    "kind": "coins",
-    "text": "50.000 Münzen"
-   },
-   {
     "kind": "pack",
-    "text": "Gold-Spielerpack 86+"
+    "text": "2× Premier-League-Gold-Spielerpack 80–83"
    },
    {
-    "kind": "item",
-    "text": "Stadion-Trophäe"
-   },
-   {
-    "kind": "champtoken",
-    "text": "25 Champions-Tokens"
+    "kind": "access",
+    "text": "Transfermarkt-Zugang"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Gewinne 100",
-    "desc": "Gewinne 100 Champions-Spiele.",
+    "title": "Verbrauchs-Fieber",
+    "desc": "Wende ein Verbrauchs-Item (Consumable) an.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "Jumbo Gold-Spielerpack"
+      "text": "Kleines Silber-Spielerpack"
+     },
+     {
+      "kind": "coins",
+      "text": "200 Münzen"
      }
     ]
    },
    {
     "n": 2,
-    "title": "Gewinne 50",
-    "desc": "Gewinne 50 Champions-Spiele.",
+    "title": "Stil und Substanz",
+    "desc": "Wende ein Chemie-Stil-Item an.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "Riesiges Gold-Pack"
+      "text": "Verbrauchs-Pack"
+     },
+     {
+      "kind": "coins",
+      "text": "200 Münzen"
      }
     ]
    },
    {
     "n": 3,
-    "title": "Gewinne 25",
-    "desc": "Gewinne 25 Champions-Spiele.",
+    "title": "Passende Formation",
+    "desc": "Ändere die Formation deines Clubs.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "10× Gold-Spielerpack 78+"
+      "text": "Kleines Silber-Spielerpack"
+     },
+     {
+      "kind": "coins",
+      "text": "200 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Für Club und Wappen",
+    "desc": "Ändere den Namen deines Clubs.",
+    "rewards": [
+     {
+      "kind": "style",
+      "text": "Sentinel"
+     },
+     {
+      "kind": "coins",
+      "text": "200 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Spiele 1",
+    "desc": "Spiele 1 Spiel in einem beliebigen FUT-Spielmodus.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Premier-League-Gold-Spieler 79+"
+     },
+     {
+      "kind": "season",
+      "text": "250 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "45",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Draft-Meilenstein",
+  "desc": "Draftet dich zur Größe!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Großes Gold-Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 15",
+    "desc": "Spiele 15 Draft-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     },
+     {
+      "kind": "pack",
+      "text": "2× Spielerpack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Draft-Spiele.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Gold-Spieler 78+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Draft-Spiele.",
+    "rewards": [
+     {
+      "kind": "boost",
+      "text": "Münz-Boost"
      }
     ]
    }
@@ -3628,54 +3556,112 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "45",
-  "cat": "Meilensteine",
-  "catKey": "Milestones",
-  "title": "Draft-Meilenstein",
-  "desc": "Draftet dich zur Größe!",
+  "id": "52",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Champions-Meisterschaft",
+  "desc": "Die Bühne ist bereitet! Zeig allen, dass du das Zeug zur goldenen G.O.A.T. hast!",
   "ends": "2031-10-01T18:59:00Z",
   "starts": "2026-08-17T19:00:00Z",
   "rewards": [
    {
+    "kind": "coins",
+    "text": "50.000 Münzen"
+   },
+   {
     "kind": "pack",
-    "text": "Großes Gold-Pack"
+    "text": "Gold-Spielerpack 86+"
+   },
+   {
+    "kind": "item",
+    "text": "Stadion-Trophäe"
+   },
+   {
+    "kind": "champtoken",
+    "text": "25 Champions-Tokens"
    }
   ],
   "tasks": [
    {
     "n": 1,
-    "title": "Spiele 15",
-    "desc": "Spiele 15 Draft-Spiele.",
+    "title": "Gewinne 100",
+    "desc": "Gewinne 100 Champions-Spiele.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "Gold-Spielerpack 75+"
-     },
-     {
-      "kind": "pack",
-      "text": "2× Spielerpack"
+      "text": "Jumbo Gold-Spielerpack"
      }
     ]
    },
    {
     "n": 2,
-    "title": "Spiele 10",
-    "desc": "Spiele 10 Draft-Spiele.",
+    "title": "Gewinne 50",
+    "desc": "Gewinne 50 Champions-Spiele.",
     "rewards": [
      {
-      "kind": "pick",
-      "text": "1 aus 2: Gold-Spieler 78+"
+      "kind": "pack",
+      "text": "Riesiges Gold-Pack"
      }
     ]
    },
    {
     "n": 3,
-    "title": "Spiele 5",
-    "desc": "Spiele 5 Draft-Spiele.",
+    "title": "Gewinne 25",
+    "desc": "Gewinne 25 Champions-Spiele.",
     "rewards": [
      {
-      "kind": "boost",
-      "text": "Münz-Boost"
+      "kind": "pack",
+      "text": "10× Gold-Spielerpack 78+"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "53",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Rivals-Meisterschaft",
+  "desc": "Schlag deine Rivalen und beweise, dass du die G.O.A.T. bist!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Großes Gold-Spielerpack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gewinne 100",
+    "desc": "Gewinne 100 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Riesiges Gold-Pack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Gewinne 50",
+    "desc": "Gewinne 50 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "10× Gold-Spielerpack 78+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Gewinne 25",
+    "desc": "Gewinne 25 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Großes Gold-Pack"
      }
     ]
    }
@@ -3800,6 +3786,155 @@ window.OBJECTIVES = [
   ]
  },
  {
+  "id": "57",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Live-Events-Meisterschaft",
+  "desc": "Erlebe das Siegergefühl in Live-Events-Spielen!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Riesiges Gold-Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gewinne 100",
+    "desc": "Gewinne 100 Live-Events-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 84+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Gewinne 50",
+    "desc": "Gewinne 50 Live-Events-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Großes Gold-Pack"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Gewinne 25",
+    "desc": "Gewinne 25 Live-Events-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Kleines Gold-Spielerpack"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "55",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Transfermarkt-Meisterschaft",
+  "desc": "Handle dich zur Transfermarkt-Meisterschaft!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "item",
+    "text": "Stadion-Trophäe"
+   },
+   {
+    "kind": "pack",
+    "text": "2× Gold-Spielerpack 82+"
+   },
+   {
+    "kind": "coins",
+    "text": "10.000 Münzen"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "1.000 einstellen",
+    "desc": "Stelle 1.000 Spieler auf den Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "3× Gold-Spielerpack 81+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "500 einstellen",
+    "desc": "Stelle 500 Spieler auf den Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 80+"
+     },
+     {
+      "kind": "coins",
+      "text": "2.500 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "250 einstellen",
+    "desc": "Stelle 250 Spieler auf den Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "coins",
+      "text": "5.000 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "1.000× Sofort kaufen",
+    "desc": "Kaufe 1.000 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "3× Gold-Spielerpack 81+"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "500× Sofort kaufen",
+    "desc": "Kaufe 500 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 80+"
+     },
+     {
+      "kind": "coins",
+      "text": "2.500 Münzen"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "250× Sofort kaufen",
+    "desc": "Kaufe 250 Spieler per „Sofort kaufen“ auf dem Transfermarkt.",
+    "rewards": [
+     {
+      "kind": "coins",
+      "text": "5.000 Münzen"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "28",
   "cat": "Grundlagen",
   "catKey": "Foundations",
@@ -3903,11 +4038,11 @@ window.OBJECTIVES = [
   ]
  },
  {
-  "id": "58",
+  "id": "56",
   "cat": "Meisterschaft",
   "catKey": "Mastery",
-  "title": "Tore-und-Vorlagen-Meisterschaft",
-  "desc": "Sammle Tore und Vorlagen und werde Tor-&-Vorlagen-Meister!",
+  "title": "Spielerbau-Meisterschaft",
+  "desc": "Arbeite dich zum SBC-Meister (Spielerbau) hoch!",
   "ends": "2031-10-01T18:59:00Z",
   "starts": "2026-08-17T19:00:00Z",
   "rewards": [
@@ -3916,9 +4051,59 @@ window.OBJECTIVES = [
     "text": "Stadion-Trophäe"
    },
    {
-    "kind": "item",
-    "text": "Stadion-Trophäe"
+    "kind": "pack",
+    "text": "2× Gold-Spielerpack 83+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "250 SBCs",
+    "desc": "Schließe 250 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "10× Gold-Spielerpack 80+"
+     }
+    ]
    },
+   {
+    "n": 2,
+    "title": "100 SBCs",
+    "desc": "Schließe 100 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "7× Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "50 SBCs",
+    "desc": "Schließe 50 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Jumbo Gold-Pack"
+     },
+     {
+      "kind": "coins",
+      "text": "2.500 Münzen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "54",
+  "cat": "Meisterschaft",
+  "catKey": "Mastery",
+  "title": "Squad-Battles-Meisterschaft",
+  "desc": "Kämpfe das ganze Jahr weiter, um zu beweisen, dass du ein Squad-Battles-Meister bist!",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
    {
     "kind": "pack",
     "text": "Riesiges Gold-Pack"
@@ -3927,83 +4112,302 @@ window.OBJECTIVES = [
   "tasks": [
    {
     "n": 1,
-    "title": "50 Flanken-Vorlagen",
-    "desc": "Gib 50 Vorlagen per Flanke in einem beliebigen FUT-Spielmodus.",
+    "title": "Gewinne 100",
+    "desc": "Gewinne 100 Squad-Battles-Spiele ab Semi-Pro.",
     "rewards": [
      {
-      "kind": "coins",
-      "text": "10.000 Münzen"
+      "kind": "pack",
+      "text": "Gold-Spielerpack 84+"
      }
     ]
    },
    {
     "n": 2,
-    "title": "50 direkte Freistöße",
-    "desc": "Erzielle 50 direkte Freistoßtore in einem beliebigen FUT-Spielmodus.",
+    "title": "Gewinne 50",
+    "desc": "Gewinne 50 Squad-Battles-Spiele ab Semi-Pro.",
     "rewards": [
      {
-      "kind": "coins",
-      "text": "10.000 Münzen"
+      "kind": "pack",
+      "text": "Großes Gold-Pack"
      }
     ]
    },
    {
     "n": 3,
-    "title": "500 Tore",
-    "desc": "Erzielle 500 Tore in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "title": "Gewinne 25",
+    "desc": "Gewinne 25 Squad-Battles-Spiele ab Semi-Pro.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Kleines Gold-Spielerpack"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "44",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Champions-Meilenstein",
+  "desc": "Jede Legende hat einen Anfang. Steig in Champions ein und beginne deinen Weg zur goldenen G.O.A.T.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "coins",
+    "text": "5.000 Münzen"
+   },
+   {
+    "kind": "pack",
+    "text": "Gold-Spielerpack 81+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 15",
+    "desc": "Spiele 15 Champions-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "4× Gold-Spielerpack 81+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Champions-Spiele.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75–83"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Champions-Spiele.",
     "rewards": [
      {
       "kind": "boost",
       "text": "Münz-Boost"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "cat": "Grundlagen",
+  "catKey": "Foundations",
+  "title": "First Team Dreams",
+  "desc": "Schließe diese SBCs (Spielerbau-Aufgaben) ab, um Belohnungen zu verdienen und dein Team zu verbessern. Alle Belohnungen sind nicht handelbar.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "player",
+    "rating": "81",
+    "pos": [
+     "LB",
+     "RM",
+     "LM",
+     "RW"
+    ],
+    "name": "Keane Lewis-Potter",
+    "stats": [
+     [
+      "PAC",
+      "81"
+     ],
+     [
+      "SHO",
+      "74"
+     ],
+     [
+      "PAS",
+      "78"
+     ],
+     [
+      "DRI",
+      "82"
+     ],
+     [
+      "DEF",
+      "76"
+     ],
+     [
+      "PHY",
+      "70"
+     ]
+    ],
+    "label": "81 Keane Lewis-Potter",
+    "col": {
+     "header": "#fff6dd",
+     "name": "#fff6dd",
+     "attribute-values": "#fff6dd",
+     "chip-bg": "#05433e"
+    }
+   },
+   {
+    "kind": "style",
+    "text": "Engine"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Gezielte Investitionen",
+    "desc": "Schließe 3 SBC-Gruppen (Spielerbau-Aufgaben) ab.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Gold-Spieler 78+"
      },
      {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 80+"
+      "kind": "season",
+      "text": "200 Saisonpunkte"
      }
     ]
    },
    {
-    "n": 4,
-    "title": "100 Tore",
-    "desc": "Erzielle 100 Tore in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "n": 2,
+    "title": "Aufsteigen durch Handeln",
+    "desc": "Schließe die SBC-Gruppe „Bronze-Upgrade“ ab.",
     "rewards": [
      {
       "kind": "pack",
-      "text": "2× Gold-Spielerpack 75+"
+      "text": "Jumbo Silber-Pack"
      },
      {
-      "kind": "coins",
-      "text": "2.500 Münzen"
+      "kind": "style",
+      "text": "Deadeye"
      }
     ]
    },
    {
-    "n": 5,
-    "title": "500 Vorlagen",
-    "desc": "Gib 500 Vorlagen in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
+    "n": 3,
+    "title": "Spieler kommen, Spieler gehen",
+    "desc": "Schließe die SBC-Gruppe „Intro to Streamlined SBCs“ ab.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Premier-League-Gold-Spieler 77+"
+     },
+     {
+      "kind": "season",
+      "text": "200 Saisonpunkte"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "43",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Rivals-Meilenstein",
+  "desc": "Der ultimative Test deines Könnens wartet in Division Rivals. Tritt gegen die Konkurrenz an und geh als Sieger hervor.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "2× Gold-Spielerpack 82+"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 15",
+    "desc": "Spiele 15 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "coins",
+      "text": "5.000 Münzen"
+     },
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Gold-Spieler 78+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Rivals-Spiele.",
+    "rewards": [
+     {
+      "kind": "pick",
+      "text": "1 aus 2: Gold-Spieler 77+"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42",
+  "cat": "Meilensteine",
+  "catKey": "Milestones",
+  "title": "Squad-Battles-Meilenstein",
+  "desc": "Die Herausforderung steht. Betritt den Platz in Squad Battles und kämpfe dich durch den Wettbewerb.",
+  "ends": "2031-10-01T18:59:00Z",
+  "starts": "2026-08-17T19:00:00Z",
+  "rewards": [
+   {
+    "kind": "pack",
+    "text": "Großes Gold-Pack"
+   }
+  ],
+  "tasks": [
+   {
+    "n": 1,
+    "title": "Spiele 15",
+    "desc": "Spiele 15 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     },
+     {
+      "kind": "pack",
+      "text": "2× Spielerpack"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Spiele 10",
+    "desc": "Spiele 10 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
+    "rewards": [
+     {
+      "kind": "pack",
+      "text": "Gold-Spielerpack 75+"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Spiele 5",
+    "desc": "Spiele 5 Squad-Battles-Spiele auf beliebiger Schwierigkeit.",
     "rewards": [
      {
       "kind": "boost",
       "text": "Münz-Boost"
-     },
-     {
-      "kind": "pack",
-      "text": "Gold-Spielerpack 80+"
-     }
-    ]
-   },
-   {
-    "n": 6,
-    "title": "100 Vorlagen",
-    "desc": "Gib 100 Vorlagen in Squad Battles ab Semi-Pro (oder Rush/Rivals/Champions/Live Events).",
-    "rewards": [
-     {
-      "kind": "pack",
-      "text": "2× Gold-Spielerpack 75+"
-     },
-     {
-      "kind": "coins",
-      "text": "2.500 Münzen"
      }
     ]
    }
